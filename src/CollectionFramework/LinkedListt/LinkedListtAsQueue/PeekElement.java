@@ -17,5 +17,7 @@ public class PeekElement {
         System.out.println("Front element: " + queue.peek()); //The peek() method returns the front element of the Queue without removing it.
 
         System.out.println("Queue after peek(): " + queue);
+
+        // peek returns head of the queue returns null if the queue is empty
     }
 }
